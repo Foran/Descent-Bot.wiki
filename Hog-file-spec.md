@@ -1,0 +1,1 @@
+Hog is descent's version of tar.  It simply packages multiple files in a single file
