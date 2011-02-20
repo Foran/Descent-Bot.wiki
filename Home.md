@@ -3,4 +3,6 @@ I often find myself wanting to play multi-player Descent (the original), but hav
 This is being built with D1X-Rebirth UDP in mind.
 
 Pages are as follows:  
--[[Hog-file-spec]]
+* [[Hog-file-spec]]  
+* [[Rdl-file-spec]]  
+* [[Msn-file-spec]]  
