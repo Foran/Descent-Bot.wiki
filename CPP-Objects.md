@@ -15,3 +15,4 @@ This page gives a high level overview of the C++ objects.
 # Global Objects
 * HogManager
 * global_Log
+* global_Config
