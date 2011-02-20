@@ -1,1 +1,1 @@
-Mission file for Descent 2, this is an enhanced version of [Msn|Msn-file-spec]]
+Mission file for Descent 2, this is an enhanced version of [[Msn|Msn-file-spec]]
