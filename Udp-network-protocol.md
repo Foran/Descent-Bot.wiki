@@ -1,5 +1,6 @@
 # Descent UDP Protocol Specification
 This protocol plays fast and loose, and in general packet loss is acceptable and expected.
+
 Each packet starts with a 1-byte Type.
 The enum below specifies it: 
 ```
