@@ -3,7 +3,7 @@ This protocol plays fast and loose, and in general packet loss is acceptable and
 
 Each packet starts with a 1-byte Type.
 The enum below specifies it: 
-```
+```C++
 /*************************************
  * UDP Packet ID's taken directly from
  * D1X-Rebirth source
